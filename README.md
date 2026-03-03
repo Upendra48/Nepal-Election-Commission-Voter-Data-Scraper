@@ -102,4 +102,3 @@ The CSV will be saved inside `voters-warehouse/`.
 ### License
 
 Educational use only. Respect the Election Commission's terms of service.
-# Nepal-Election-Commission-Voter-Data-Scraper
