@@ -102,3 +102,6 @@ The CSV will be saved inside `voters-warehouse/`.
 ### License
 
 Educational use only. Respect the Election Commission's terms of service.
+
+### Reference
+All thanks to [Prashant Ghimire](https://github.com/prash5t/scrap-election-commission-nepal)
